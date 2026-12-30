@@ -1,0 +1,51 @@
+Ticket_ID,Title,Category,Urgency,Status
+TKT-1001,Invoice PDF not downloading,Billing,High,In Progress
+TKT-1002,API rate limit 429 error,Technical,Medium,Open
+TKT-1003,Refund status inquiry,Billing,High,Resolved
+TKT-1004,Account locked after failed attempts,Account,Medium,In Progress
+TKT-1005,Slow dashboard loading,Technical,High,Open
+TKT-1006,How to add a new team member?,General,High,Open
+TKT-1007,Integration documentation link,General,High,Resolved
+TKT-1008,GST number update request,Billing,Low,Open
+TKT-1009,Double charge on credit card,Billing,Medium,In Progress
+TKT-1010,Integration documentation link,General,High,In Progress
+TKT-1011,How to add a new team member?,General,High,Resolved
+TKT-1012,Bulk plan pricing question,General,Medium,Resolved
+TKT-1013,Slow dashboard loading,Technical,High,Resolved
+TKT-1014,Request for product demo,General,Medium,Open
+TKT-1015,How to add a new team member?,General,Medium,Open
+TKT-1016,Invoice PDF not downloading,Billing,High,Resolved
+TKT-1017,Request for product demo,General,Medium,Resolved
+TKT-1018,Password reset email not received,Account,Medium,Open
+TKT-1019,Subscription renewal failed,Billing,Medium,In Progress
+TKT-1020,Feedback on new UI update,General,High,Resolved
+TKT-1021,Bulk plan pricing question,General,Low,Open
+TKT-1022,Subscription renewal failed,Billing,Low,Resolved
+TKT-1023,GST number update request,Billing,High,In Progress
+TKT-1024,Change registered email address,Account,Low,Resolved
+TKT-1025,Dark mode setting not saving,Technical,Medium,Open
+TKT-1026,Subscription renewal failed,Billing,Medium,Open
+TKT-1027,How to add a new team member?,General,High,Resolved
+TKT-1028,Request for product demo,General,Medium,Resolved
+TKT-1029,Bulk plan pricing question,General,Medium,In Progress
+TKT-1030,App crashes on file upload,Technical,Medium,In Progress
+TKT-1031,Request for product demo,General,Medium,In Progress
+TKT-1032,App crashes on file upload,Technical,High,Open
+TKT-1033,Invoice PDF not downloading,Billing,High,Resolved
+TKT-1034,GST number update request,Billing,High,Open
+TKT-1035,App crashes on file upload,Technical,Low,Open
+TKT-1036,Account locked after failed attempts,Account,Medium,Resolved
+TKT-1037,Change registered email address,Account,High,Resolved
+TKT-1038,App crashes on file upload,Technical,Low,Open
+TKT-1039,Subscription renewal failed,Billing,Low,Resolved
+TKT-1040,Password reset email not received,Account,Low,Open
+TKT-1041,Request for product demo,General,High,In Progress
+TKT-1042,Bulk plan pricing question,General,High,Open
+TKT-1043,Slow dashboard loading,Technical,Low,Resolved
+TKT-1044,Export CSV shows blank rows,Technical,Medium,Resolved
+TKT-1045,Two-factor OTP delayed,Account,Medium,Resolved
+TKT-1046,Password reset email not received,Account,High,In Progress
+TKT-1047,Subscription renewal failed,Billing,Low,Open
+TKT-1048,Cannot update profile picture,Account,High,Open
+TKT-1049,Bulk plan pricing question,General,Low,Resolved
+TKT-1050,GST number update request,Billing,High,Resolved
